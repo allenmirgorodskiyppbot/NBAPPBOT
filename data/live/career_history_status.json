@@ -1,13 +1,13 @@
 {
-  "attempted_at": "2026-12-05T04:21:15.943712+00:00",
-  "manifest_sha256": "ec0f00139f1600a5c550673d1a32be08e4b479f57403a463eb3e819c3c9a4cae",
-  "observations": 179797,
+  "attempted_at": "2026-12-05T22:18:26.586682+00:00",
+  "manifest_sha256": "d03db79cc23c23002145218e7e89ef5903979c0c1e678d94349d748268e0dbc1",
+  "observations": 180206,
   "parts": 22,
-  "players": 517,
+  "players": 519,
   "rejected_games": 107,
-  "requested_participants": 518,
+  "requested_participants": 520,
   "scope": "Career-history collection only; not current-game readiness.",
-  "source_data_through_date": "2026-12-01",
-  "status": "unchanged",
+  "source_data_through_date": "2026-12-04",
+  "status": "updated",
   "unresolved_targets": []
 }
