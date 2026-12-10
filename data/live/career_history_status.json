@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-09T14:50:22.535379+00:00",
+  "attempted_at": "2026-12-10T05:42:57.650925+00:00",
   "manifest_sha256": "4c3f028aa881af4020ede058ab90fcbb28f20ca68d16672ae9d0b260862129ff",
   "observations": 180592,
   "parts": 22,
@@ -8,6 +8,6 @@
   "requested_participants": 520,
   "scope": "Career-history collection only; not current-game readiness.",
   "source_data_through_date": "2026-12-08",
-  "status": "updated",
+  "status": "unchanged",
   "unresolved_targets": []
 }
