@@ -12,7 +12,7 @@
       "provider_id_unique": true,
       "season": "2026-27",
       "season_type": "Regular Season",
-      "source_content_sha256": "94a10ab1e1b6766c315d1f0285b758e94e1a44d686361650ffd502e7a7e430eb",
+      "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
       "source_dates": [
         "2026-11-23",
         "2026-11-25",
@@ -32,7 +32,7 @@
         "nba:2026-12-10:HOU:LAC"
       ],
       "source_player_name": "Brandon Ingram",
-      "source_published_at": "2026-12-12T12:32:43+00:00",
+      "source_published_at": "2026-12-13T12:34:32+00:00",
       "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
       "upstream_full_game_validated": true
     },
@@ -46,7 +46,7 @@
       "provider_id_unique": true,
       "season": "2026-27",
       "season_type": "Regular Season",
-      "source_content_sha256": "94a10ab1e1b6766c315d1f0285b758e94e1a44d686361650ffd502e7a7e430eb",
+      "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
       "source_dates": [
         "2026-11-06",
         "2026-11-12",
@@ -57,7 +57,8 @@
         "2026-11-30",
         "2026-12-02",
         "2026-12-07",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-12"
       ],
       "source_game_ids": [
         "nba:2026-11-06:BOS:CHA",
@@ -69,10 +70,11 @@
         "nba:2026-11-30:CHA:WAS",
         "nba:2026-12-02:BOS:CHA",
         "nba:2026-12-07:CHA:TOR",
-        "nba:2026-12-10:CHA:NYK"
+        "nba:2026-12-10:CHA:NYK",
+        "nba:2026-12-12:CHA:WAS"
       ],
       "source_player_name": "Grant Williams",
-      "source_published_at": "2026-12-12T12:32:43+00:00",
+      "source_published_at": "2026-12-13T12:34:32+00:00",
       "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
       "upstream_full_game_validated": true
     },
@@ -86,7 +88,7 @@
       "provider_id_unique": true,
       "season": "2026-27",
       "season_type": "Regular Season",
-      "source_content_sha256": "94a10ab1e1b6766c315d1f0285b758e94e1a44d686361650ffd502e7a7e430eb",
+      "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
       "source_dates": [
         "2026-11-07",
         "2026-11-24",
@@ -95,7 +97,8 @@
         "2026-11-30",
         "2026-12-02",
         "2026-12-06",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-12"
       ],
       "source_game_ids": [
         "nba:2026-11-07:DEN:IND",
@@ -105,10 +108,11 @@
         "nba:2026-11-30:DEN:DET",
         "nba:2026-12-02:DEN:PHI",
         "nba:2026-12-06:DEN:SAC",
-        "nba:2026-12-10:DEN:GSW"
+        "nba:2026-12-10:DEN:GSW",
+        "nba:2026-12-12:DEN:UTA"
       ],
       "source_player_name": "Julian Strawther",
-      "source_published_at": "2026-12-12T12:32:43+00:00",
+      "source_published_at": "2026-12-13T12:34:32+00:00",
       "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
       "upstream_full_game_validated": true
     },
@@ -122,14 +126,15 @@
       "provider_id_unique": true,
       "season": "2026-27",
       "season_type": "Regular Season",
-      "source_content_sha256": "94a10ab1e1b6766c315d1f0285b758e94e1a44d686361650ffd502e7a7e430eb",
+      "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
       "source_dates": [
         "2026-11-27",
         "2026-11-29",
         "2026-12-01",
         "2026-12-03",
         "2026-12-06",
-        "2026-12-10"
+        "2026-12-10",
+        "2026-12-12"
       ],
       "source_game_ids": [
         "nba:2026-11-27:DEN:UTA",
@@ -137,10 +142,11 @@
         "nba:2026-12-01:GSW:UTA",
         "nba:2026-12-03:POR:UTA",
         "nba:2026-12-06:MIL:UTA",
-        "nba:2026-12-10:LAL:UTA"
+        "nba:2026-12-10:LAL:UTA",
+        "nba:2026-12-12:DEN:UTA"
       ],
       "source_player_name": "Jusuf Nurki\u0107",
-      "source_published_at": "2026-12-12T12:32:43+00:00",
+      "source_published_at": "2026-12-13T12:34:32+00:00",
       "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
       "upstream_full_game_validated": true
     },
@@ -154,7 +160,7 @@
       "provider_id_unique": true,
       "season": "2026-27",
       "season_type": "Regular Season",
-      "source_content_sha256": "94a10ab1e1b6766c315d1f0285b758e94e1a44d686361650ffd502e7a7e430eb",
+      "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
       "source_dates": [
         "2026-11-04"
       ],
@@ -162,7 +168,7 @@
         "nba:2026-11-04:BKN:CHA"
       ],
       "source_player_name": "Kon Knueppel",
-      "source_published_at": "2026-12-12T12:32:43+00:00",
+      "source_published_at": "2026-12-13T12:34:32+00:00",
       "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
       "upstream_full_game_validated": true
     },
@@ -176,7 +182,7 @@
       "provider_id_unique": true,
       "season": "2026-27",
       "season_type": "Regular Season",
-      "source_content_sha256": "94a10ab1e1b6766c315d1f0285b758e94e1a44d686361650ffd502e7a7e430eb",
+      "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
       "source_dates": [
         "2026-12-02",
         "2026-12-06",
@@ -188,7 +194,7 @@
         "nba:2026-12-10:MIN:SAC"
       ],
       "source_player_name": "Maxime Raynaud",
-      "source_published_at": "2026-12-12T12:32:43+00:00",
+      "source_published_at": "2026-12-13T12:34:32+00:00",
       "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
       "upstream_full_game_validated": true
     },
@@ -202,7 +208,7 @@
       "provider_id_unique": true,
       "season": "2026-27",
       "season_type": "Regular Season",
-      "source_content_sha256": "94a10ab1e1b6766c315d1f0285b758e94e1a44d686361650ffd502e7a7e430eb",
+      "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
       "source_dates": [
         "2026-11-08",
         "2026-11-11",
@@ -234,7 +240,7 @@
         "nba:2026-12-10:CHI:ORL"
       ],
       "source_player_name": "Nic Claxton",
-      "source_published_at": "2026-12-12T12:32:43+00:00",
+      "source_published_at": "2026-12-13T12:34:32+00:00",
       "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
       "upstream_full_game_validated": true
     },
@@ -248,7 +254,7 @@
       "provider_id_unique": true,
       "season": "2026-27",
       "season_type": "Regular Season",
-      "source_content_sha256": "94a10ab1e1b6766c315d1f0285b758e94e1a44d686361650ffd502e7a7e430eb",
+      "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
       "source_dates": [
         "2026-11-07",
         "2026-11-09",
@@ -278,7 +284,7 @@
         "nba:2026-12-10:IND:WAS"
       ],
       "source_player_name": "T.J. McConnell",
-      "source_published_at": "2026-12-12T12:32:43+00:00",
+      "source_published_at": "2026-12-13T12:34:32+00:00",
       "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
       "upstream_full_game_validated": true
     }
@@ -4719,11 +4725,11 @@
     ]
   },
   "season": "2026-27",
-  "source_checked_at": "2026-12-13T05:57:29.272474+00:00",
-  "source_content_sha256": "94a10ab1e1b6766c315d1f0285b758e94e1a44d686361650ffd502e7a7e430eb",
-  "source_data_through_date": "2026-12-11",
-  "source_published_at": "2026-12-12T12:32:43+00:00",
+  "source_checked_at": "2026-12-14T05:40:16.544275+00:00",
+  "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
+  "source_data_through_date": "2026-12-12",
+  "source_published_at": "2026-12-13T12:34:32+00:00",
   "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
   "upstream_full_game_validated": true,
-  "validated_player_rows": 9365
+  "validated_player_rows": 9575
 }
