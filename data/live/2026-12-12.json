@@ -3853,7 +3853,7 @@
       "date": "2026-12-12",
       "dreb": 1,
       "espn_player_id": "3914044",
-      "fga": 8,
+      "fga": 9,
       "fgm": 1,
       "fouls": 3,
       "fta": 0,
@@ -4018,7 +4018,7 @@
       "date": "2026-12-12",
       "dreb": 8,
       "espn_player_id": "3032977",
-      "fga": 18,
+      "fga": 19,
       "fgm": 10,
       "fouls": 4,
       "fta": 7,
@@ -4027,13 +4027,13 @@
       "minute_precision": "Publisher numeric minutes; zero/absent minutes with no DNP flag remain unknown.",
       "minutes": 33,
       "opponent": "NYK",
-      "oreb": 8,
+      "oreb": 9,
       "player": "Giannis Antetokounmpo",
       "player_id": "name:giannisantetokounmpo",
       "plus_minus": 9,
       "provider_player_id": "3032977",
       "pts": 23,
-      "reb": 16,
+      "reb": 17,
       "season": "2026-27",
       "season_type": "Regular Season",
       "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
@@ -4080,7 +4080,7 @@
     {
       "appearance_state": "Played",
       "ast": 2,
-      "blk": 1,
+      "blk": 0,
       "date": "2026-12-12",
       "dreb": 13,
       "espn_player_id": "4066261",
@@ -4113,7 +4113,7 @@
     {
       "appearance_state": "Played",
       "ast": 0,
-      "blk": 1,
+      "blk": 2,
       "date": "2026-12-12",
       "dreb": 1,
       "espn_player_id": "6475",
@@ -7049,12 +7049,12 @@
     }
   ],
   "publication_source": "SportsDataverse public ESPN extract",
-  "published_at": "2026-12-13T12:34:32+00:00",
-  "publisher_file_data_through_date": "2026-12-12",
+  "published_at": "2026-12-14T12:38:21+00:00",
+  "publisher_file_data_through_date": "2026-12-13",
   "schema_version": 1,
-  "scope_revision": "c720a4ec4fc2bee9981be55ff35bc9ec7ca3f792b5daf0700d0aa8e445f3d05e",
+  "scope_revision": "a813f8b00f946190a12a3d8e99018d1901458fee441587c22644ababa166fad3",
   "source": "espn",
-  "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
+  "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
   "source_data_through_date": "2026-12-12",
   "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
   "team_inventory_verified": {
@@ -7065,22 +7065,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "BKN"
     },
     "BOS": {
@@ -7090,22 +7090,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "BOS"
     },
     "CHI": {
@@ -7115,22 +7115,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "CHI"
     },
     "DAL": {
@@ -7140,22 +7140,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "DAL"
     },
     "DET": {
@@ -7165,22 +7165,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "DET"
     },
     "HOU": {
@@ -7190,22 +7190,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "HOU"
     },
     "IND": {
@@ -7215,22 +7215,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "IND"
     },
     "LAC": {
@@ -7240,22 +7240,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "LAC"
     },
     "LAL": {
@@ -7265,22 +7265,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "LAL"
     },
     "NOP": {
@@ -7290,22 +7290,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "NOP"
     },
     "OKC": {
@@ -7315,22 +7315,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "OKC"
     },
     "SAC": {
@@ -7340,22 +7340,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "SAC"
     },
     "SAS": {
@@ -7365,22 +7365,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "SAS"
     },
     "TOR": {
@@ -7390,22 +7390,22 @@
       "inventory_sources": [
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_schedules/nba_schedule_2027.parquet",
-          "source_content_sha256": "6271d1e064174396e6cccdbdd69cc01c7caa6a12e9fe1d68c3da0bc06fa1aec8",
-          "source_published_at": "2026-12-13T15:17:53Z"
+          "source_content_sha256": "a26d39a544f44a33f6ac1126d8fb752fd86f72f6eb1823bcf28ea14ec24ce2e6",
+          "source_published_at": "2026-12-14T15:17:39Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-          "source_content_sha256": "c7cccc9b3d28ba05fe09ff4ab8a5dcb6c8ae0407455a83d0c4f15469b53f7b6d",
-          "source_published_at": "2026-12-13T22:39:29Z"
+          "source_content_sha256": "c44d510744b5bf72a46f1547061eee02b90929a9a05d883de28d8a2d8ecae73a",
+          "source_published_at": "2026-12-15T03:10:48Z"
         },
         {
           "source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
-          "source_content_sha256": "54a64b3ea1befb1bdf23db79c0d623067c6d2bf1233ad73c11c43e8d9e5925a3",
-          "source_published_at": "2026-12-13T12:34:32+00:00"
+          "source_content_sha256": "d57e262320b704f3ce8d391c7257847e701dff3dfb33d8b9e235ce00ef1d05ed",
+          "source_published_at": "2026-12-14T12:38:21+00:00"
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-14T05:40:44.816428+00:00",
+      "inventory_verified_at": "2026-12-15T12:00:29.040536+00:00",
       "team": "TOR"
     }
   },
