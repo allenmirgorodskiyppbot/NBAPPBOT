@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-19T01:40:00.680211+00:00",
+  "attempted_at": "2026-12-19T06:59:59.683820+00:00",
   "attempts": [
     {
       "error_type": "HTTPStatusError",
       "http_status": 403,
-      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261218"
+      "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261219"
     },
     {
       "error_type": "ReadTimeout",
@@ -12,8 +12,8 @@
       "source": "https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json"
     }
   ],
-  "date": "2026-12-18",
-  "next_retry_at": "2026-12-19T01:50:00.680211+00:00",
+  "date": "2026-12-19",
+  "next_retry_at": "2026-12-19T07:09:59.683820+00:00",
   "next_retry_is_estimate": true,
   "note": "No source was verified. Any prior event relay is retained with its original timestamp.",
   "retry_interval_seconds": 600,
