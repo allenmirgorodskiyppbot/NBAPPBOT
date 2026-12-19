@@ -5140,7 +5140,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "ATL"
     },
     "CHA": {
@@ -5165,7 +5165,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "CHA"
     },
     "CLE": {
@@ -5190,7 +5190,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "CLE"
     },
     "DAL": {
@@ -5215,7 +5215,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "DAL"
     },
     "DEN": {
@@ -5240,7 +5240,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "DEN"
     },
     "GSW": {
@@ -5265,7 +5265,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "GSW"
     },
     "LAL": {
@@ -5290,7 +5290,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "LAL"
     },
     "MEM": {
@@ -5315,7 +5315,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "MEM"
     },
     "MIA": {
@@ -5340,7 +5340,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "MIA"
     },
     "MIL": {
@@ -5365,7 +5365,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "MIL"
     },
     "MIN": {
@@ -5390,7 +5390,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "MIN"
     },
     "NYK": {
@@ -5415,7 +5415,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "NYK"
     },
     "ORL": {
@@ -5440,7 +5440,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "ORL"
     },
     "PHI": {
@@ -5465,7 +5465,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "PHI"
     },
     "PHX": {
@@ -5490,7 +5490,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "PHX"
     },
     "POR": {
@@ -5515,7 +5515,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "POR"
     },
     "UTA": {
@@ -5540,7 +5540,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "UTA"
     },
     "WAS": {
@@ -5565,7 +5565,7 @@
         }
       ],
       "inventory_verification_source": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nba_stats_player_game_logs/player_game_logs_2027.parquet",
-      "inventory_verified_at": "2026-12-19T19:07:22.689358+00:00",
+      "inventory_verified_at": "2026-12-19T22:07:30.619058+00:00",
       "team": "WAS"
     }
   },
