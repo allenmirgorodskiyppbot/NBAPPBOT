@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-24T21:45:55.198360+00:00",
+  "attempted_at": "2026-12-25T01:56:10.670181+00:00",
   "attempts": [
     {
       "error_type": "HTTPStatusError",
@@ -13,7 +13,7 @@
     }
   ],
   "date": "2026-12-24",
-  "next_retry_at": "2026-12-24T21:55:55.198360+00:00",
+  "next_retry_at": "2026-12-25T02:06:10.670181+00:00",
   "next_retry_is_estimate": true,
   "note": "No source was verified. Any prior event relay is retained with its original timestamp.",
   "retry_interval_seconds": 600,
