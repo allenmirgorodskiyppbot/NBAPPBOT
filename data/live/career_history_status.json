@@ -1,8 +1,13 @@
 {
-  "attempted_at": "2026-12-27T23:51:14.499634+00:00",
-  "error_type": "HTTPStatusError",
-  "http_status": 404,
-  "note": "Prior career bundle preserved; source access did not succeed.",
+  "attempted_at": "2026-12-28T06:27:59.998069+00:00",
+  "manifest_sha256": "5618b0196d09e0e02cfdb0fd827b5ebc0bd36a4dee730399e1b9d0620d87eed5",
+  "observations": 184231,
+  "parts": 22,
+  "players": 528,
+  "rejected_games": 107,
+  "requested_participants": 529,
   "scope": "Career-history collection only; not current-game readiness.",
-  "status": "unavailable"
+  "source_data_through_date": "2026-12-26",
+  "status": "updated",
+  "unresolved_targets": []
 }
