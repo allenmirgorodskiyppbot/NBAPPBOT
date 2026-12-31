@@ -229,7 +229,7 @@
       "date": "2026-12-28",
       "dreb": 5,
       "espn_player_id": "4277813",
-      "fga": 6,
+      "fga": 5,
       "fgm": 2,
       "fouls": 2,
       "fta": 0,
@@ -252,7 +252,7 @@
       "stl": 5,
       "team": "NOP",
       "tov": 1,
-      "tpa": 3,
+      "tpa": 2,
       "tpm": 0
     },
     {
@@ -493,7 +493,7 @@
       "date": "2026-12-28",
       "dreb": 1,
       "espn_player_id": "4683634",
-      "fga": 4,
+      "fga": 5,
       "fgm": 2,
       "fouls": 0,
       "fta": 2,
@@ -516,7 +516,7 @@
       "stl": 0,
       "team": "NOP",
       "tov": 0,
-      "tpa": 3,
+      "tpa": 4,
       "tpm": 1
     },
     {
@@ -3491,12 +3491,12 @@
     }
   ],
   "publication_source": "SportsDataverse public ESPN extract",
-  "published_at": "2026-12-30T12:27:23+00:00",
-  "publisher_file_data_through_date": "2026-12-29",
+  "published_at": "2026-12-31T12:26:13+00:00",
+  "publisher_file_data_through_date": "2026-12-30",
   "schema_version": 1,
   "scope_revision": "22445ccfb7006e6a15696e991638b2bb198e9d23caf2265ceef9d44ec836d7b2",
   "source": "espn",
-  "source_content_sha256": "06827b522916fe82415f8597ff716d327478bd292249075f00db485401ede29d",
+  "source_content_sha256": "ec4a64ccd53f7addc42554200ae39a1e3be33f9828d832412cd6d831a87cc329",
   "source_data_through_date": "2026-12-28",
   "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
   "upstream_full_game_validated": true
