@@ -10220,12 +10220,12 @@
     }
   ],
   "publication_source": "SportsDataverse public ESPN extract",
-  "published_at": "2026-12-31T12:26:13+00:00",
-  "publisher_file_data_through_date": "2026-12-30",
+  "published_at": "2027-01-01T12:25:32+00:00",
+  "publisher_file_data_through_date": "2026-12-31",
   "schema_version": 1,
   "scope_revision": "22445ccfb7006e6a15696e991638b2bb198e9d23caf2265ceef9d44ec836d7b2",
   "source": "espn",
-  "source_content_sha256": "ec4a64ccd53f7addc42554200ae39a1e3be33f9828d832412cd6d831a87cc329",
+  "source_content_sha256": "074a3ae143a6ec8c8511a0a4a9e2d40398956f8e4e83edcd8e562e38a046d06a",
   "source_data_through_date": "2026-12-27",
   "source_url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/espn_nba_player_boxscores/player_box_2027.parquet",
   "upstream_full_game_validated": true
